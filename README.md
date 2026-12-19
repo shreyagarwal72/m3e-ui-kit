@@ -54,3 +54,11 @@ M3ETheme(
     // Your content here
 }
 ```
+
+## Design Rules
+
+- **No bordered / outlined AI-generated components.** Never use `OutlinedTextField`, `OutlinedButton`, default bordered `SegmentedButton`, or `BorderStroke` on cards/containers.
+- Always use **borderless tonal surfaces** with `SmoothRoundedShape`:
+  - `M3ESegmentedRow` instead of `SingleChoiceSegmentedButtonRow` / `SegmentedButton`
+  - `M3ETogglePill` instead of bordered chips/toggles
+  - Filled tonal `TextField` (`indicatorColor = Color.Transparent`) instead of `OutlinedTextField`
